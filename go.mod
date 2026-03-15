@@ -1,0 +1,3 @@
+module github.com/noidilin/boot-docker
+
+go 1.26.1
